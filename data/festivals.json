@@ -2,7 +2,7 @@
   "version": 1,
   "timezone": "Asia/Kolkata",
   "generatedAt": "2026-11-07T00:00:00+05:30",
-  "lastSyncAt": "2026-12-29T09:51:09.618Z",
+  "lastSyncAt": "2026-12-30T09:41:36.846Z",
   "lastSyncStatus": "partial",
   "policy": {
     "neverOverwriteVerifiedWithUnreliable": true,
@@ -238,16 +238,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -258,16 +258,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
@@ -394,16 +394,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -414,16 +414,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
@@ -498,16 +498,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.timeanddate.com/holidays/india/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -518,16 +518,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.timeanddate.com/holidays/india/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
@@ -864,16 +864,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -884,16 +884,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
@@ -916,16 +916,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -936,16 +936,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
@@ -1364,16 +1364,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -1384,16 +1384,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
@@ -1686,16 +1686,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -1706,16 +1706,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
@@ -2258,16 +2258,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         },
         "2027": {
@@ -2278,16 +2278,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-29"
+              "retrievedAt": "2026-12-30"
             }
           ],
-          "verifiedAt": "2026-12-29",
-          "lastCheckedAt": "2026-12-29",
+          "verifiedAt": "2026-12-30",
+          "lastCheckedAt": "2026-12-30",
           "notes": ""
         }
       }
