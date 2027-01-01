@@ -2,7 +2,7 @@
   "version": 1,
   "timezone": "Asia/Kolkata",
   "generatedAt": "2026-11-07T00:00:00+05:30",
-  "lastSyncAt": "2026-12-31T09:43:11.614Z",
+  "lastSyncAt": "2027-01-01T10:00:16.496Z",
   "lastSyncStatus": "partial",
   "policy": {
     "neverOverwriteVerifiedWithUnreliable": true,
@@ -258,16 +258,36 @@
             {
               "name": "civil-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-01-01",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "civil-fixed",
+              "url": "https://www.india.gov.in/",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -310,6 +330,21 @@
           ],
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-01-14",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -373,6 +408,26 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-01-15",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -414,16 +469,36 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-01-26",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "goi-fixed",
+              "url": "https://www.india.gov.in/",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -477,6 +552,21 @@
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-01-31",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -518,16 +608,36 @@
             {
               "name": "civil-fixed",
               "url": "https://www.timeanddate.com/holidays/india/",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-02-14",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "civil-fixed",
+              "url": "https://www.timeanddate.com/holidays/india/",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -581,6 +691,21 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-02-23",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -625,6 +750,21 @@
           "lastCheckedAt": "2026-11-07",
           "notes": "Expected start. Moon-sighting dependent; Eid-ul-Fitr 2027 is still provisional.",
           "end": "2027-03-09"
+        },
+        "2028": {
+          "date": "2028-01-28",
+          "status": "provisional",
+          "moonDependent": true,
+          "sources": [
+            {
+              "name": "aladhan",
+              "url": "https://api.aladhan.com/v1/hToG/01-09-1449",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": "Moon-sighting dependent date. Keep the last verified or gazetted value until a stronger source agrees."
         }
       }
     },
@@ -687,6 +827,26 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-03-10",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -738,6 +898,21 @@
           ],
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-03-11",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -791,6 +966,26 @@
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-03-27",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -843,6 +1038,26 @@
           "verifiedAt": null,
           "lastCheckedAt": "2026-11-07",
           "notes": "Provisional civil date. Do not treat as final until moon sighting or a gazetted list confirms it."
+        },
+        "2028": {
+          "date": "2028-02-27",
+          "status": "provisional",
+          "moonDependent": true,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "aladhan",
+              "url": "https://api.aladhan.com/v1/hToG/01-10-1449",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": "Moon-sighting dependent date. Keep the last verified or gazetted value until a stronger source agrees."
         }
       }
     },
@@ -884,16 +1099,36 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-04-14",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "western-computus",
+              "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -936,16 +1171,36 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-04-16",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "western-computus",
+              "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -1003,6 +1258,26 @@
           ],
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-04-03",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -1093,6 +1368,21 @@
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-04-13",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -1139,6 +1429,21 @@
           ],
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-05-08",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -1192,6 +1497,26 @@
           "verifiedAt": null,
           "lastCheckedAt": "2026-11-07",
           "notes": "Provisional. Keep 16 May as a possible local moon-sighting date until a gazetted list is issued."
+        },
+        "2028": {
+          "date": "2028-05-05",
+          "status": "provisional",
+          "moonDependent": true,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "aladhan",
+              "url": "https://api.aladhan.com/v1/hToG/10-12-1449",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": "Moon-sighting dependent date. Keep the last verified or gazetted value until a stronger source agrees."
         }
       }
     },
@@ -1249,6 +1574,31 @@
           "verifiedAt": null,
           "lastCheckedAt": "2026-11-07",
           "notes": "Expected Ashura date. Confirm against moon sighting and the 2027 gazetted list."
+        },
+        "2028": {
+          "date": "2028-06-03",
+          "status": "provisional",
+          "moonDependent": true,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "aladhan",
+              "url": "https://api.aladhan.com/v1/hToG/10-01-1450",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": "Moon-sighting dependent date. Keep the last verified or gazetted value until a stronger source agrees."
         }
       }
     },
@@ -1343,6 +1693,21 @@
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-07-06",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -1384,16 +1749,36 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-08-15",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "goi-fixed",
+              "url": "https://www.india.gov.in/",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -1447,6 +1832,26 @@
           "verifiedAt": null,
           "lastCheckedAt": "2026-11-07",
           "notes": "Expected 12 Rabi al-Awwal date, overlapping Independence Day. Moon-sighting dependent; Independence Day theme has higher priority."
+        },
+        "2028": {
+          "date": "2028-08-03",
+          "status": "provisional",
+          "moonDependent": true,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "aladhan",
+              "url": "https://api.aladhan.com/v1/hToG/12-03-1450",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": "Moon-sighting dependent date. Keep the last verified or gazetted value until a stronger source agrees."
         }
       }
     },
@@ -1493,6 +1898,21 @@
           ],
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-09-01",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -1556,6 +1976,26 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-08-05",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -1608,6 +2048,21 @@
           "verifiedAt": null,
           "lastCheckedAt": "2026-11-07",
           "notes": "Drik lists 25 August while Tirth lists 24 August 2027; keep the fallback but do not publish until the tradition/location-specific date is resolved."
+        },
+        "2028": {
+          "date": "2028-08-13",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -1665,6 +2120,21 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-08-23",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -1706,16 +2176,36 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-10-02",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "goi-fixed",
+              "url": "https://www.india.gov.in/",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -1867,6 +2357,21 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-09-27",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -1918,6 +2423,21 @@
           ],
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-10-07",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -2034,6 +2554,26 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-10-17",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -2085,6 +2625,21 @@
           ],
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-10-18",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
@@ -2138,6 +2693,21 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-10-19",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -2190,6 +2760,21 @@
           "verifiedAt": "2026-12-12",
           "lastCheckedAt": "2026-12-12",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-10-23",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -2237,6 +2822,21 @@
           "verifiedAt": "2026-11-07",
           "lastCheckedAt": "2026-11-07",
           "notes": ""
+        },
+        "2028": {
+          "date": "2028-11-02",
+          "status": "provisional",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": null,
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
         }
       }
     },
@@ -2278,16 +2878,36 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2026-12-31"
+              "retrievedAt": "2027-01-01"
             }
           ],
-          "verifiedAt": "2026-12-31",
-          "lastCheckedAt": "2026-12-31",
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
+          "notes": ""
+        },
+        "2028": {
+          "date": "2028-12-25",
+          "status": "verified",
+          "moonDependent": false,
+          "sources": [
+            {
+              "name": "goi-fixed",
+              "url": "https://www.india.gov.in/",
+              "retrievedAt": "2027-01-01"
+            },
+            {
+              "name": "drik-panchang",
+              "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
+              "retrievedAt": "2027-01-01"
+            }
+          ],
+          "verifiedAt": "2027-01-01",
+          "lastCheckedAt": "2027-01-01",
           "notes": ""
         }
       }
