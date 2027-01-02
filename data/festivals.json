@@ -2,7 +2,7 @@
   "version": 1,
   "timezone": "Asia/Kolkata",
   "generatedAt": "2026-11-07T00:00:00+05:30",
-  "lastSyncAt": "2027-01-01T10:00:16.496Z",
+  "lastSyncAt": "2027-01-02T09:27:46.658Z",
   "lastSyncStatus": "partial",
   "policy": {
     "neverOverwriteVerifiedWithUnreliable": true,
@@ -258,16 +258,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -278,16 +278,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }
@@ -469,16 +469,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -489,16 +489,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }
@@ -608,16 +608,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.timeanddate.com/holidays/india/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -628,16 +628,16 @@
             {
               "name": "civil-fixed",
               "url": "https://www.timeanddate.com/holidays/india/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }
@@ -1099,16 +1099,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -1119,16 +1119,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }
@@ -1171,16 +1171,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -1191,16 +1191,16 @@
             {
               "name": "western-computus",
               "url": "https://en.wikipedia.org/wiki/Date_of_Easter",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }
@@ -1749,16 +1749,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -1769,16 +1769,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }
@@ -2176,16 +2176,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -2196,16 +2196,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }
@@ -2878,16 +2878,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         },
         "2028": {
@@ -2898,16 +2898,16 @@
             {
               "name": "goi-fixed",
               "url": "https://www.india.gov.in/",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             },
             {
               "name": "drik-panchang",
               "url": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028",
-              "retrievedAt": "2027-01-01"
+              "retrievedAt": "2027-01-02"
             }
           ],
-          "verifiedAt": "2027-01-01",
-          "lastCheckedAt": "2027-01-01",
+          "verifiedAt": "2027-01-02",
+          "lastCheckedAt": "2027-01-02",
           "notes": ""
         }
       }

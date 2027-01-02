@@ -1,6 +1,1106 @@
 {
   "entries": [
     {
+      "at": "2027-01-02T09:27:36.157Z",
+      "action": "source-error",
+      "error": "fetch failed",
+      "source": "imd-rashtriya-panchanga"
+    },
+    {
+      "at": "2027-01-02T09:27:36.158Z",
+      "action": "source-check",
+      "source": "tirth-panchang",
+      "year": 2027,
+      "status": "no-dated-items-found"
+    },
+    {
+      "at": "2027-01-02T09:27:36.159Z",
+      "festival": "republic-day",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-01-26",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.159Z",
+      "festival": "independence-day",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-08-15",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.159Z",
+      "festival": "gandhi-jayanti",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-10-02",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.159Z",
+      "festival": "christmas",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-12-25",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.159Z",
+      "festival": "new-year",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-01-01",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "valentines-day",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-02-14",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "easter",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-03-28",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "good-friday",
+      "year": "2027",
+      "action": "updated",
+      "date": "2027-03-26",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "lohri",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "lohri",
+          "date": "2027-01-14",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "makar-sankranti",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "makar-sankranti",
+          "date": "2027-01-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "makar-sankranti",
+          "date": "2027-01-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "vasant-panchami",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "vasant-panchami",
+          "date": "2027-02-11",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "maha-shivratri",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "maha-shivratri",
+          "date": "2027-03-06",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "eid-ul-fitr",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "eid-ul-fitr",
+          "date": "2027-03-10",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "eid-ul-fitr",
+          "date": "2027-03-09",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/01-10-1448",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "holika-dahan",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "holika-dahan",
+          "date": "2027-03-21",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "holika-dahan",
+          "date": "2027-03-21",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "holi",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "holi",
+          "date": "2027-03-22",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "ugadi-gudi-padwa",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ugadi-gudi-padwa",
+          "date": "2027-04-07",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "ugadi-gudi-padwa",
+          "date": "2027-04-07",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "baisakhi",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "baisakhi",
+          "date": "2027-04-14",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "ram-navami",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ram-navami",
+          "date": "2027-04-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "eid-ul-adha",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "eid-ul-adha",
+          "date": "2027-05-17",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "eid-ul-adha",
+          "date": "2027-05-16",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/10-12-1448",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "buddha-purnima",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "buddha-purnima",
+          "date": "2027-05-20",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "muharram",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "muharram",
+          "date": "2027-06-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "muharram",
+          "date": "2027-06-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "muharram",
+          "date": "2027-06-15",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/10-01-1449",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "guru-purnima",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "guru-purnima",
+          "date": "2027-07-18",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "milad-un-nabi",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "milad-un-nabi",
+          "date": "2027-08-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "milad-un-nabi",
+          "date": "2027-08-14",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/12-03-1449",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "raksha-bandhan",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "raksha-bandhan",
+          "date": "2027-08-17",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "raksha-bandhan",
+          "date": "2027-08-17",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "janmashtami",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "janmashtami",
+          "date": "2027-08-25",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "ganesh-chaturthi",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ganesh-chaturthi",
+          "date": "2027-09-04",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "onam",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "onam",
+          "date": "2027-09-12",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "dussehra",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "dussehra",
+          "date": "2027-10-09",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "karwa-chauth",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "karwa-chauth",
+          "date": "2027-10-18",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "diwali",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "diwali",
+          "date": "2027-10-29",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        },
+        {
+          "id": "diwali",
+          "date": "2027-10-29",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "govardhan-puja",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "govardhan-puja",
+          "date": "2027-10-30",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "bhai-dooj",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "bhai-dooj",
+          "date": "2027-10-31",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "chhath-puja",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "chhath-puja",
+          "date": "2027-11-04",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "guru-nanak-jayanti",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "guru-nanak-jayanti",
+          "date": "2027-11-14",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:36.160Z",
+      "festival": "ramadan",
+      "year": "2027",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ramadan",
+          "date": "2027-02-08",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/01-09-1448",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.656Z",
+      "action": "source-error",
+      "error": "fetch failed",
+      "source": "imd-rashtriya-panchanga"
+    },
+    {
+      "at": "2027-01-02T09:27:46.656Z",
+      "action": "source-check",
+      "source": "tirth-panchang",
+      "year": 2028,
+      "status": "no-dated-items-found"
+    },
+    {
+      "at": "2027-01-02T09:27:46.657Z",
+      "festival": "republic-day",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-01-26",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.657Z",
+      "festival": "independence-day",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-08-15",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.657Z",
+      "festival": "gandhi-jayanti",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-10-02",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.657Z",
+      "festival": "christmas",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-12-25",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.657Z",
+      "festival": "new-year",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-01-01",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "valentines-day",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-02-14",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "easter",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-04-16",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "good-friday",
+      "year": "2028",
+      "action": "updated",
+      "date": "2028-04-14",
+      "status": "verified"
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "lohri",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "lohri",
+          "date": "2028-01-14",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "makar-sankranti",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "makar-sankranti",
+          "date": "2028-01-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "makar-sankranti",
+          "date": "2028-01-15",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "vasant-panchami",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "vasant-panchami",
+          "date": "2028-01-31",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "maha-shivratri",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "maha-shivratri",
+          "date": "2028-02-23",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "eid-ul-fitr",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "eid-ul-fitr",
+          "date": "2028-02-27",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "eid-ul-fitr",
+          "date": "2028-02-26",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/01-10-1449",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "holika-dahan",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "holika-dahan",
+          "date": "2028-03-10",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "holika-dahan",
+          "date": "2028-03-10",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "holi",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "holi",
+          "date": "2028-03-11",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "ugadi-gudi-padwa",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ugadi-gudi-padwa",
+          "date": "2028-03-27",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "ugadi-gudi-padwa",
+          "date": "2028-03-27",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "ram-navami",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ram-navami",
+          "date": "2028-04-03",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "ram-navami",
+          "date": "2028-04-04",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "baisakhi",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "baisakhi",
+          "date": "2028-04-13",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "eid-ul-adha",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "eid-ul-adha",
+          "date": "2028-05-05",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "eid-ul-adha",
+          "date": "2028-05-05",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/10-12-1449",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "buddha-purnima",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "buddha-purnima",
+          "date": "2028-05-08",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "muharram",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "muharram",
+          "date": "2028-06-03",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "muharram",
+          "date": "2028-06-03",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "muharram",
+          "date": "2028-06-03",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/10-01-1450",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "guru-purnima",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "guru-purnima",
+          "date": "2028-07-06",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "milad-un-nabi",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "milad-un-nabi",
+          "date": "2028-08-03",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "milad-un-nabi",
+          "date": "2028-08-03",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/12-03-1450",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "raksha-bandhan",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "raksha-bandhan",
+          "date": "2028-08-05",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "raksha-bandhan",
+          "date": "2028-08-05",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "janmashtami",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "janmashtami",
+          "date": "2028-08-13",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "ganesh-chaturthi",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ganesh-chaturthi",
+          "date": "2028-08-23",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "onam",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "onam",
+          "date": "2028-09-01",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "dussehra",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "dussehra",
+          "date": "2028-09-27",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "karwa-chauth",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "karwa-chauth",
+          "date": "2028-10-07",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "diwali",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "diwali",
+          "date": "2028-10-17",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        },
+        {
+          "id": "diwali",
+          "date": "2028-10-17",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "govardhan-puja",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "govardhan-puja",
+          "date": "2028-10-18",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "bhai-dooj",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "bhai-dooj",
+          "date": "2028-10-19",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "chhath-puja",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "chhath-puja",
+          "date": "2028-10-23",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "guru-nanak-jayanti",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "guru-nanak-jayanti",
+          "date": "2028-11-02",
+          "source": "drik-panchang",
+          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2028"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T09:27:46.658Z",
+      "festival": "ramadan",
+      "year": "2028",
+      "action": "kept-existing",
+      "reason": "no-consensus",
+      "sources": [
+        {
+          "id": "ramadan",
+          "date": "2028-01-28",
+          "source": "aladhan",
+          "sourceUrl": "https://api.aladhan.com/v1/hToG/01-09-1449",
+          "moonDependent": true
+        }
+      ]
+    },
+    {
       "at": "2027-01-01T10:00:05.995Z",
       "action": "source-error",
       "error": "fetch failed",
@@ -5817,1004 +6917,7 @@
           "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
         }
       ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "ugadi-gudi-padwa",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ugadi-gudi-padwa",
-          "date": "2027-04-07",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "ugadi-gudi-padwa",
-          "date": "2027-04-07",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "baisakhi",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "baisakhi",
-          "date": "2027-04-14",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "ram-navami",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ram-navami",
-          "date": "2027-04-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "eid-ul-adha",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "eid-ul-adha",
-          "date": "2027-05-17",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "eid-ul-adha",
-          "date": "2027-05-16",
-          "source": "aladhan",
-          "sourceUrl": "https://api.aladhan.com/v1/hToG/10-12-1448",
-          "moonDependent": true
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "buddha-purnima",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "buddha-purnima",
-          "date": "2027-05-20",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "muharram",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "muharram",
-          "date": "2027-06-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "muharram",
-          "date": "2027-06-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "muharram",
-          "date": "2027-06-15",
-          "source": "aladhan",
-          "sourceUrl": "https://api.aladhan.com/v1/hToG/10-01-1449",
-          "moonDependent": true
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "guru-purnima",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "guru-purnima",
-          "date": "2027-07-18",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "milad-un-nabi",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "milad-un-nabi",
-          "date": "2027-08-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "milad-un-nabi",
-          "date": "2027-08-14",
-          "source": "aladhan",
-          "sourceUrl": "https://api.aladhan.com/v1/hToG/12-03-1449",
-          "moonDependent": true
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "raksha-bandhan",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "raksha-bandhan",
-          "date": "2027-08-17",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "raksha-bandhan",
-          "date": "2027-08-17",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "janmashtami",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "janmashtami",
-          "date": "2027-08-25",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "ganesh-chaturthi",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ganesh-chaturthi",
-          "date": "2027-09-04",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "onam",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "onam",
-          "date": "2027-09-12",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "dussehra",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "dussehra",
-          "date": "2027-10-09",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "karwa-chauth",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "karwa-chauth",
-          "date": "2027-10-18",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "diwali",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "diwali",
-          "date": "2027-10-29",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "diwali",
-          "date": "2027-10-29",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "govardhan-puja",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "govardhan-puja",
-          "date": "2027-10-30",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "bhai-dooj",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "bhai-dooj",
-          "date": "2027-10-31",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "chhath-puja",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "chhath-puja",
-          "date": "2027-11-04",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "guru-nanak-jayanti",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "guru-nanak-jayanti",
-          "date": "2027-11-14",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T09:10:47.192Z",
-      "festival": "ramadan",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ramadan",
-          "date": "2027-02-08",
-          "source": "aladhan",
-          "sourceUrl": "https://api.aladhan.com/v1/hToG/01-09-1448",
-          "moonDependent": true
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.333Z",
-      "action": "source-error",
-      "error": "fetch failed",
-      "source": "imd-rashtriya-panchanga"
-    },
-    {
-      "at": "2026-12-26T08:53:48.334Z",
-      "action": "source-check",
-      "source": "tirth-panchang",
-      "year": 2026,
-      "status": "no-dated-items-found"
-    },
-    {
-      "at": "2026-12-26T08:53:48.335Z",
-      "festival": "republic-day",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-01-26",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.335Z",
-      "festival": "independence-day",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-08-15",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.335Z",
-      "festival": "gandhi-jayanti",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-10-02",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "christmas",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-12-25",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "new-year",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-01-01",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "valentines-day",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-02-14",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "easter",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-04-05",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "good-friday",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-04-03",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "lohri",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "lohri",
-          "date": "2026-01-13",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "makar-sankranti",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "makar-sankranti",
-          "date": "2026-01-14",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        },
-        {
-          "id": "makar-sankranti",
-          "date": "2026-01-14",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "vasant-panchami",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "vasant-panchami",
-          "date": "2026-01-23",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "maha-shivratri",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "maha-shivratri",
-          "date": "2026-02-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "holika-dahan",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "holika-dahan",
-          "date": "2026-03-03",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        },
-        {
-          "id": "holika-dahan",
-          "date": "2026-03-03",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "holi",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "holi",
-          "date": "2026-03-04",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.336Z",
-      "festival": "ugadi-gudi-padwa",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ugadi-gudi-padwa",
-          "date": "2026-03-19",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        },
-        {
-          "id": "ugadi-gudi-padwa",
-          "date": "2026-03-19",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.337Z",
-      "festival": "eid-ul-fitr",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-03-21",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.337Z",
-      "festival": "ram-navami",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ram-navami",
-          "date": "2026-03-26",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        },
-        {
-          "id": "ram-navami",
-          "date": "2026-03-27",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.337Z",
-      "festival": "baisakhi",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "baisakhi",
-          "date": "2026-04-14",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.337Z",
-      "festival": "buddha-purnima",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-05-01",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.337Z",
-      "festival": "eid-ul-adha",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-05-27",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "muharram",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-06-26",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "guru-purnima",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "guru-purnima",
-          "date": "2026-07-29",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "onam",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "onam",
-          "date": "2026-08-26",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "milad-un-nabi",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-08-26",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "raksha-bandhan",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "raksha-bandhan",
-          "date": "2026-08-28",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        },
-        {
-          "id": "raksha-bandhan",
-          "date": "2026-08-28",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "janmashtami",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "janmashtami",
-          "date": "2026-09-04",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "ganesh-chaturthi",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ganesh-chaturthi",
-          "date": "2026-09-14",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "dussehra",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-10-20",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "karwa-chauth",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "karwa-chauth",
-          "date": "2026-10-29",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "diwali",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-11-08",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "govardhan-puja",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "govardhan-puja",
-          "date": "2026-11-10",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "bhai-dooj",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "bhai-dooj",
-          "date": "2026-11-11",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.338Z",
-      "festival": "chhath-puja",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "chhath-puja",
-          "date": "2026-11-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2026"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:48.339Z",
-      "festival": "guru-nanak-jayanti",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-11-24",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.339Z",
-      "festival": "mahavir-jayanti",
-      "year": "2026",
-      "action": "updated",
-      "date": "2026-03-31",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:48.339Z",
-      "festival": "ramadan",
-      "year": "2026",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "ramadan",
-          "date": "2026-02-18",
-          "source": "aladhan",
-          "sourceUrl": "https://api.aladhan.com/v1/hToG/01-09-1447",
-          "moonDependent": true
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:58.830Z",
-      "action": "source-error",
-      "error": "fetch failed",
-      "source": "imd-rashtriya-panchanga"
-    },
-    {
-      "at": "2026-12-26T08:53:58.830Z",
-      "action": "source-check",
-      "source": "tirth-panchang",
-      "year": 2027,
-      "status": "no-dated-items-found"
-    },
-    {
-      "at": "2026-12-26T08:53:58.830Z",
-      "festival": "republic-day",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-01-26",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.830Z",
-      "festival": "independence-day",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-08-15",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.831Z",
-      "festival": "gandhi-jayanti",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-10-02",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.831Z",
-      "festival": "christmas",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-12-25",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.831Z",
-      "festival": "new-year",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-01-01",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.831Z",
-      "festival": "valentines-day",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-02-14",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.831Z",
-      "festival": "easter",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-03-28",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.832Z",
-      "festival": "good-friday",
-      "year": "2027",
-      "action": "updated",
-      "date": "2027-03-26",
-      "status": "verified"
-    },
-    {
-      "at": "2026-12-26T08:53:58.832Z",
-      "festival": "lohri",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "lohri",
-          "date": "2027-01-14",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:58.832Z",
-      "festival": "makar-sankranti",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "makar-sankranti",
-          "date": "2027-01-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "makar-sankranti",
-          "date": "2027-01-15",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:58.832Z",
-      "festival": "vasant-panchami",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "vasant-panchami",
-          "date": "2027-02-11",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:58.832Z",
-      "festival": "maha-shivratri",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "maha-shivratri",
-          "date": "2027-03-06",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:58.832Z",
-      "festival": "eid-ul-fitr",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "eid-ul-fitr",
-          "date": "2027-03-10",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "eid-ul-fitr",
-          "date": "2027-03-09",
-          "source": "aladhan",
-          "sourceUrl": "https://api.aladhan.com/v1/hToG/01-10-1448",
-          "moonDependent": true
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T08:53:58.832Z",
-      "festival": "holika-dahan",
-      "year": "2027",
-      "action": "kept-existing",
-      "reason": "no-consensus",
-      "sources": [
-        {
-          "id": "holika-dahan",
-          "date": "2027-03-21",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        },
-        {
-          "id": "holika-dahan",
-          "date": "2027-03-21",
-          "source": "drik-panchang",
-          "sourceUrl": "https://www.drikpanchang.com/calendars/indian/indiancalendar.html?year=2027"
-        }
-      ]
     }
   ],
-  "lastRunAt": "2027-01-01T10:00:16.497Z"
+  "lastRunAt": "2027-01-02T09:27:46.659Z"
 }
